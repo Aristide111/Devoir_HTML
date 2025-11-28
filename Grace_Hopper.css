@@ -1,0 +1,187 @@
+.mustard {
+    color:#ffaa00;
+}
+
+@font-face {
+    font-family: 'Yantramanav';
+    src: url('Yantramanav/Yantramanav-Black.ttf'); /*Permet d'appeler la police stockée en local*/
+}
+
+@font-face {
+    font-family: 'Great_vibes';
+    src: url('Great_Vibes/GreatVibes-Regular.ttf');
+
+}
+
+body {
+    background-image: url(First_Computer_Bug\,_1945.jpg) ; /* couleur du fond de la page*/
+    background-repeat:repeat-y ; /* empêche répétition de l'image*/
+    background-size:100%;
+    margin-left: 2%;
+    margin-right: 2%;
+    margin-bottom: 5%;
+}
+
+h1 { 
+    background: transparent; /*permet de rendre le fond transparent*/
+    font-family:'Great_vibes', Arial; 
+    letter-spacing: 2px; 
+    font-size: 500% ; /*permet de gérer la taille*/
+    color: #e7c6c6; /*change la couleur*/
+    text-decoration: underline; /*souligne*/
+    text-align: center;
+    padding-bottom:  /*permet de définir les marges des éléments*/
+}
+
+nav {
+    font-family:'Yantramanav', Arial; /*Definit la police et police de secours*/
+    font-size: 150%;
+    display: flex ; /* type flex (responsivité + mise en page)*/
+    flex-direction :row ;/*axe des items : de gauche a droite */
+    justify-content:space-evenly; /*répartition des items : espacées */
+    padding-bottom: 1%;
+    
+}
+
+a:visited{ /*permet de définir la couleur des liens cliqués*/
+    color:#ff0000;
+}
+
+a:link { /*permet de définir la couleur des liens non cliqués */
+    color: #e7c6c6; 
+}
+
+a:hover { /*Modifie la couleur de l'élément au surlignage*/
+    color: #ffaa00;
+}
+
+
+main {
+    font-family:'Yantramanav', Arial; 
+    letter-spacing: 2px; 
+    font-size: 150%;
+    display: flex ;
+    text-align: justify;
+   
+}
+
+
+.bio{
+    background-color: #380361;
+    display: flex ; 
+    flex-direction :column ;
+    justify-content:flex-start ;
+    flex-wrap :wrap ;
+    width: 65%; /*redimentionne la largeur*/
+    border-width: 5px ;  /* taille de la bordure, je ne suis pas parvenu a la transposer en %*/
+    border-style: outset; /* style de la bordure*/
+    border-color: #ffaa00; /* couleur de la bordure*/
+    border-spacing: 10px; /* définit la taille de la bordure*/
+    border-radius: 10%; /* définit la brodure arrondie*/
+    padding-top: 2%;
+    padding-bottom: 2%;
+    position: relative; /*la position de la div dépend de celle du curseur*/
+    margin-right: 2%;
+}
+
+    .bio h2 {
+        font-family:'Yantramanav', Arial; 
+        color:#ffaa00;
+        padding-left: 10%;
+        font-size: 25px;
+    }
+
+    .bio h3 {
+        font-family:'Yantramanav', Arial; 
+        color:yellow;
+        padding-left: 15%;
+        font-size: 20px;
+    }
+
+    .bio p {
+        padding-left: 10%;
+        padding-right: 10%;
+        color: #e7c6c6;
+        font-size: 17px;
+    }
+
+    .bio ol {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .bio li {
+        color: #e7c6c6;
+        font-size: 15px;
+    }
+    .bio href:hover{
+        color:#ffaa00;
+    }
+
+.resume {
+    background-color: #681691;
+    display: flex ; 
+    flex-direction :column ;
+    align-items: center;
+    width:35%;
+    height: fit-content; /*permet d'alligner la taille sur le contenu*/
+    border-width: 2px ;
+    border-style: outset;
+    border-color: #ffaa00;
+    border-radius: 10%;
+    position:sticky; /*permet de garder l'élément en vue lors du déroulement*/
+    top:0;
+}
+
+    .comodore {
+        width: 40%; /*30*/
+        height: auto;
+        padding-top: 2%;
+        padding-bottom: 2%;
+
+
+        
+    }
+    .resume table {
+        table-layout:fixed ; /* stabilise le contenu du tableau */
+        width: 60%; /* rempli l'espace dans le containeur*/
+        padding-bottom: 5%;
+
+        td {
+            font-size: 16px; /*13*/
+        }
+    
+    }
+    .flag {
+        display: flex;
+        width: 15%;
+        height: auto;
+        
+    }
+
+        .comodore:hover{ /* augmente la taille et arrondit les angles quand l'élément est survolé*/
+        width: 80%;
+        height: auto;
+        border-radius: 10%;
+    }
+    
+@media (max-width: 1200px) { /*modifie les <div> et leurs dispositions dans <body> lors du passage en dessous de 1200px, permet responsivité du site
+    ici ordre est modifié avec order et les positions deviennent statiques. Les deux <div> sont organisée en colomnes*/
+    
+
+    main {
+        flex-wrap: wrap;
+        flex-direction:column;
+}
+
+    .bio {
+        width: 100%;
+        order:2;
+        position: static;
+    }
+    .resume {
+        width: 100% ;
+        order:1;
+        position:static
+    }
+}
